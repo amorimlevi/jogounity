@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Jogo.unity
+    guid: a51ac4a3b01074f4fa2f467e6b1e3163
+  - enabled: 0
+    path: Assets/JOGO SALVO AGORA.unity
+    guid: cc77353ad4903ca47ad09b79e730a0f5
+  - enabled: 1
+    path: Assets/Novo save.unity
+    guid: 5967e5af6fa060c429f41150716603e5
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
